@@ -1,0 +1,16 @@
+html, body {
+    margin: 0;
+    height: 100%;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+    aspect-ratio: 960 / 740;
+    width: min(100vw, calc(100vh * 960 / 740));
+    height: auto;
+}
